@@ -91,7 +91,7 @@ class StatusBarHook : IXposedHookLoadPackage {
             }
         )
 
-        XposedHelpers.XposedBridge.hookAllMethods(targetClass, "onLayout", object : XC_MethodHook() {
+        XposedBridge.hookAllMethods(targetClass, "onLayout", object : XC_MethodHook() {
             override fun afterHookedMethod(param: MethodHookParam) {
                 try {
                     prefs?.reload()
