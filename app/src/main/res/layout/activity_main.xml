@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="iOS StatusBar Config"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1. Kecepatan Jaringan"
+            android:textStyle="bold"
+            android:textSize="16sp" />
+
+        <CheckBox
+            android:id="@+id/cbNetSpeed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Aktifkan Kecepatan Jaringan" />
+
+        <Spinner
+            android:id="@+id/spNetSpeedPos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvNetSpeedSize"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ukuran Teks: 11 sp" />
+
+        <SeekBar
+            android:id="@+id/sbNetSpeedSize"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="12"
+            android:progress="3"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2. Teks &amp; Ukuran 4G"
+            android:textStyle="bold"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/etLabel4G"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contoh: 4G, 4G+, 5G"
+            android:inputType="text"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvLabel4GSize"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ukuran Teks 4G: 11 sp" />
+
+        <SeekBar
+            android:id="@+id/sbLabel4GSize"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="12"
+            android:progress="3"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3. Baterai Pill"
+            android:textStyle="bold"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvPillWidth"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lebar Pill: 28 dp" />
+
+        <SeekBar
+            android:id="@+id/sbPillWidth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="30"
+            android:progress="10"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvPillHeight"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tinggi Pill: 15 dp" />
+
+        <SeekBar
+            android:id="@+id/sbPillHeight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="16"
+            android:progress="5"
+            android:layout_marginBottom="8dp" />
+
+        <CheckBox
+            android:id="@+id/cbChargeAnim"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Animasi Charging"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="4. Sudut Lengkung (Corner Radius)"
+            android:textStyle="bold"
+            android:textSize="16sp" />
+
+        <CheckBox
+            android:id="@+id/cbCornerEnabled"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Aktifkan Sudut Lengkung" />
+
+        <CheckBox
+            android:id="@+id/cbCornerTopOnly"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sudut Atas Saja" />
+
+        <TextView
+            android:id="@+id/tvCornerRadius"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Radius: 18 dp" />
+
+        <SeekBar
+            android:id="@+id/sbCornerRadius"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="48"
+            android:progress="18"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Simpan Pengaturan"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnRestartSystemUi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Restart SystemUI (Root)" />
+
+    </LinearLayout>
+</ScrollView>
