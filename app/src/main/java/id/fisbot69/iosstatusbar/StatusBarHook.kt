@@ -125,7 +125,7 @@ class StatusBarHook : IXposedHookLoadPackage {
     }
 
     private fun hookImageViewDrawable(prefs: XSharedPreferences?) {
-        XposedBridge.XposedBridge.hookAllMethods(ImageView::class.java, "setImageDrawable", object : XC_MethodHook() {
+        XposedBridge.hookAllMethods(ImageView::class.java, "setImageDrawable", object : XC_MethodHook() {
             override fun beforeHookedMethod(param: MethodHookParam) {
                 try {
                     val iv = param.thisObject as ImageView
