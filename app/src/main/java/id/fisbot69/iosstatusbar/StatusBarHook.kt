@@ -91,7 +91,7 @@ class StatusBarHook : IXposedHookLoadPackage {
             }
         )
 
-        XposedHelpers.hookAllMethods(targetClass, "onLayout", object : XC_MethodHook() {
+        XposedHelpers.XposedBridge.hookAllMethods(targetClass, "onLayout", object : XC_MethodHook() {
             override fun afterHookedMethod(param: MethodHookParam) {
                 try {
                     prefs?.reload()
@@ -125,7 +125,7 @@ class StatusBarHook : IXposedHookLoadPackage {
     }
 
     private fun hookImageViewDrawable(prefs: XSharedPreferences?) {
-        XposedBridge.hookAllMethods(ImageView::class.java, "setImageDrawable", object : XC_MethodHook() {
+        XposedBridge.XposedBridge.hookAllMethods(ImageView::class.java, "setImageDrawable", object : XC_MethodHook() {
             override fun beforeHookedMethod(param: MethodHookParam) {
                 try {
                     val iv = param.thisObject as ImageView
